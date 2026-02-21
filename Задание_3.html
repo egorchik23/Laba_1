@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Интернет-магазин коллекционных игрушек LABUBU">
+    <title>LABUBU shop</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            color: #333;
+            padding: 20px;
+        }
+        
+        h1 {
+            color: #000;
+            font-size: 32px;
+        }
+        
+        h2 {
+            color: #000;
+            font-size: 24px;
+        }
+        
+        p {
+            color: #333;
+            font-size: 16px;
+            margin: 10px 0;
+        }
+
+        a {
+            color: #00f;
+        }
+        
+        ul {
+            font-size: 20px;
+        }
+        
+        article button {
+            background-color: #0f0;
+            color: #000;
+            border: 0;
+            padding: 10px 20px;
+            border-radius: 30px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        article {
+            text-align: center;
+            border: 1px solid #000;
+            padding: 10px;
+            margin-bottom: 20px;
+            border-radius: 5px;
+            margin-right: 60%;
+        }
+
+        article img {
+            text-align: center;
+            width: 300px;
+            border-radius: 10px;
+        }
+        
+        .skidka {
+            color: #FF69B4;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        header img {
+            width: 300px;
+        }
+        
+        input {
+            padding: 8px 300px;
+            border: 1px solid;
+            border-radius: 16px;
+            font-size: 15px;
+        }
+        :placeholder-shown{
+        padding-left: 10px;
+        }
+
+        button {
+            padding: 9px;
+            border: 1px solid;
+            border-radius: 8px;
+        }
+    </style>
+
+<body>
+    <header>
+        <img src="https://avatars.mds.yandex.net/i?id=84fbc81e40efb831a8d5df50216159239c7f9d96-5232511-images-thumbs&n=13" alt="LABUBU логотип">
+        <nav>
+            <ul>
+                <li><a href="">Главная</a></li>
+                <li><a href="">Каталог</a></li>
+                <li><a href="">О нас</a></li>
+                <li><a href="">Контакты</a></li>
+                <li><a href="">Корзина</a></li>
+            </ul>
+        </nav>
+        <form>
+            <input placeholder="Поиск товара...">
+            <button>Поиск</button>
+        </form>
+    </header>
+    
+    <main>
+        <h1>Добро пожаловать на главную страницу LABUBU shop!</h1>
+
+        <section>
+            <h2>Популярные товары</h2>
+            
+            <article>
+                <img src="https://avatars.mds.yandex.net/i?id=7b0ee52b79684e27dbe2fbf480dfb7091efe3d5a-4768960-images-thumbs&n=13" alt="labubu_brown" width="200">
+                <h3><b>Лабубу коричневая обыкновенная</b></h3>
+                <p><i>Популярная мягкая игрушка/брелок. Стандартная модель лабубы в коричневом цвете.</i></p>
+                <p><b>Цена: 55 000 руб</b></p>
+                <button>Добавить в корзину</button>
+            </article>
+                
+            <article>
+                <img src="https://avatars.mds.yandex.net/i?id=d0d7b469fdc412777669f8ae33e89111fdaf21d5-4575688-images-thumbs&n=13" alt="labubu_cola" width="200">
+                <h3><b>Лабубу coca-cola</b></h3>
+                <p><i>Популярная мягкая игрушка/брелок. Модель: лабуба в банке coca-cola.</i></p>
+                <p><b>Цена: 16 500 руб</b></p>
+                <button>Добавить в корзину</button>
+            </article>
+        </section>
+        
+        <section>
+            <h2>Товары по скидке</h2>
+
+            <article>
+                <img src="https://avatars.mds.yandex.net/i?id=5e906d79c25f801a8fd623e8eccfbd8880d5b388-4258571-images-thumbs&n=13" alt="black_labubu" width="200">
+                <h3><b>Черная лабуба</b></h3>
+                <p><i>Стильная черная лабуба для коллекции</i></p>
+                <p><b>Цена по скидке:</b> 10 0000 руб <span class="skidka">(-40%)</span></p>
+                <button>Добавить в корзину</button>
+            </article>
+                
+            <article>
+                <img src="https://avatars.mds.yandex.net/i?id=e951d15cc6ae767beefb7fde097c12bd8afc3c27-4012775-images-thumbs&n=13" alt="white_labubu" width="200">
+                <h3><b>Белая лабуба</b></h3>
+                <p><i>Нежная белая лабуба</i></p>
+                <p><b>Цена по скидке:</b> 12 000 руб <span class="skidka">(-25%)</span></p>
+                <button>Добавить в корзину</button>
+            </article>
+        </section>
+    </main>
+    
+    <footer>
+        <p>&copy; 2024 LABUBU shop. Все права защищены.</p>
+        <p>Контактная информация: 
+            <a href="">info@labubu.shop</a> | 
+            <a href=""> +7 (123) 456-78-90</a>
+        </p>
+        <p>Мы в соцсетях: 
+            <a href="">VK</a> | 
+            <a href="">Telegram</a> | 
+            <a href="">Instagram</a>
+        </p>
+    </footer>
+</body>
+</html>
